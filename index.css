@@ -44,12 +44,13 @@
   }
 }
 
-@media (max-width:480px){
+@media (max-width:570px){
   .hero-section{
     height: 30vh;
   }
     #st-1{
-    margin-top: 600px;
+    margin-top: 100px;
+    
   }
 }
 #navhr{
@@ -153,8 +154,36 @@ border: 1px solid white
 
 /* Optional: tighten layout on very small screens */
 @media (max-width: 576px) {
+   .find-bmw h2 {
+    font-size: 1.4rem;
+  }.find-bmw{
+    padding-top: 600px;
+  }
+
   .find-card {
-    padding: 2rem 1.25rem;
+    padding: 1.5rem 1rem;
+    
+  }
+
+  .find-icon i {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+  }
+
+  .find-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .find-card button {
+    width: 100%;
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+
+  /* Reduce spacing between cards */
+  .find-bmw .row {
+    row-gap: 20px;
   }
 }
 .hero{
@@ -264,7 +293,7 @@ z-index: 4;
 }
 @media(max-width: 480px) {
   .content {
-    top: 25%;
+    top: 60%;
     padding-left: 20%;
   }
   .content h1{

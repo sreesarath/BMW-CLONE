@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW Clone</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+ 
+</head>
+
+<body>
+
+  <div class="page-wrap">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3 shadow-sm" style="background-color:#545451;">
+      <div class="container">
+
+        <!-- LEFT SIDE: LOGO + MENU -->
+        <div class="d-flex align-items-center">
+
+          <!-- LOGO -->
+          <a class="navbar-brand me-3" href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" width="55" alt="">
+          </a>
+
+          <!-- TOGGLER FOR MOBILE -->
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <i class="fa-solid fa-bars text-white fs-3"></i>
+          </button>
+
+          <!-- DESKTOP NAV LINKS -->
+          <ul class="navbar-nav fw-bold d-none d-lg-flex">
+            <li id="ICONS" class="nav-item mx-2"><a class="nav-link text-white" href="#">All Models</a></li>
+            <li id="ICONS" class="nav-item mx-2"><a class="nav-link text-white" href="#">Electric</a></li>
+            <li id="ICONS" class="nav-item mx-2"><a class="nav-link text-white" href="#">Visit Online Shop <span><i
+                    class="fa-solid fa-angle-down"></i></span></a></li>
+            <li id="ICONS" class="nav-item mx-2"><a class="nav-link text-white" href="#">More BMW <span><i
+                    class="fa-solid fa-angle-down"></i></span></a></li>
+          </ul>
+        </div>
+
+
+        <!-- RIGHT SIDE: ICONS -->
+        <div class="d-flex align-items-center gap-4 text-white fs-5">
+          <i id="ICONS" class="fa-regular fa-user"></i>
+          <i id="ICONS" class="fa-solid fa-cart-arrow-down"></i>
+          <i id="ICONS" class="fa-regular fa-heart"></i>
+          <i id="ICONS" class="fa-solid fa-location-dot"></i>
+        </div>
+
+      </div>
+    </nav>
+
+    <hr class="text-light" id="navhr">
+
+
+    <!-- HERO SECTION -->
+    <section class="hero-section d-flex align-items-center">
+      <div class="container text-white">
+        <button style="margin-top: 150px; margin-left: -1150px;" class="btn btn-primary btn-lg px-4 mb-2">Discover
+          now</button>
+      </div>
+    </section>
+
+    <section class="hero-mobile d-lg-none">
+      <div class="mobile-card">
+        <img src="https://bmw.scene7.com/is/image/BMW/Website_Banner_2_v3_desktop_without_text_1?fmt=webp&wid=600"
+          class="img-fluid w-100" alt="">
+        <div id="st-1" class="overlay d-flex flex-column justify-content-center  text-center  p-5">
+          <h2>50 YEARS OF<br>COMFORTING<br>THRILL SEEKERS.</h2>
+          <button  class="btn btn-primary btn-lg w-100 mt-3">Discover now</button>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- =================== MOBILE SIDEBAR MENU =================== -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">BMW Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item mb-3"><a class="nl text-dark pb-2" href="#">Models</a></li>
+          <li class="nav-item mb-3"><a class="nl text-dark pb-2" href="#">Electric</a></li>
+          <li class="nav-item mb-3"><a class="nl text-dark pb-2" href="#">Configurator</a></li>
+
+          <li class="nav-item dropdown mb-3">
+            <a class="nl dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown">
+              Visit Online Shop
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown mb-3">
+            <a class="nl dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown">
+              More BMW
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="up-arrow" id="phone">
+      <a id="up-ic"><i class="fa-solid fa-phone fa-lg"></i></a>
+    </div>
+    <section class="find-bmw py-5 bg-white">
+      <div class="container text-center">
+        <h2 style=" font-family: 'Roboto', 'Arial', 'Helvetica', sans-serif;" class="mb-4">Find your BMW.</h2>
+        <div class="row g-4">
+          <!-- card 1 -->
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="find-card h-100">
+              <div class="find-icon mb-5">
+                <i class="fa-solid fa-car"></i>
+
+
+              </div>
+              <h4 class="mb-2">Find a new car.</h4>
+
+              <button class="btn btn-outline-dark px-4">Search now</button>
+            </div>
+
+          </div>
+          <!-- card 2 -->
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="find-card h-100">
+              <div class="find-icon mb-5">
+                <i class="fa-solid fa-car"></i>
+
+
+              </div>
+              <h4 class="mb-2">Book a test drive.</h4>
+              <button class="btn btn-outline-dark px-4">Request a test drive</button>
+            </div>
+
+          </div>
+          <!-- card 3 -->
+          <div class="col-12 col-md-4 col-lg-4">
+            <div class="find-card h-100">
+              <div class="find-icon mb-5">
+                <i class="fa-solid fa-car"></i>
+
+
+              </div>
+              <h4 class="mb-2">Build Your Own.</h4>
+              <button class="btn btn-outline-dark px-4">configure & price</button>
+
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+    <section class="hero">
+     <video src="https://bmw.scene7.com/is/content/BMW/The%20New%202GC_16x7-AVS.m3u8" playsinline autoplay muted loop type="video/mp4" id="video-background" class="hero-video"></video>
+     <div class="overlay"></div>
+     <div class="content">
+      <h1>THE NEW <br>
+        <span>2</span></h1>
+      <p>Leave The Boring Behind</p>
+      <button class="cta-btn">Skip Boring</button>
+     </div>
+     <button class="video-controll" id="pause-button">
+      <i id="play-pause-icon" class="fa-solid fa-circle-pause"></i>
+     </button>
+
+    </section>
+    <script>
+      const video = document.getElementById('video-background');
+      const pauseButton = document.getElementById('pause-button');
+      const playPauseIcon = document.getElementById('play-pause-icon');
+
+      pauseButton.addEventListener('click', function()  {
+        if (video.paused) {
+          video.play();
+          playPauseIcon.src='<i class="fa-solid fa-circle-pause"></i>'
+         
+        } else {
+          video.pause();
+          playPauseIcon.src='<i class="fa-solid fa-play"></i>'
+          
+        }
+      });
+    </script>
+    <section class="pc-2">
+      <div class="pc-2-content">
+        <h1>LUXURY.FAST.FORWARD</h1>
+        <P>THE BMW 7 RANGE</P>
+        <button class="pc-2-btn">Discover Now</button>
+      </div>
+
+    </section>
+    <section class="pc-3">
+      <div classt="pc-3-content">
+        <p class="tag">THE ALL-NEW</p>
+        <h1>X3</h1>
+        <P class="sub">MASTER EVERY MOMENT</P>
+        <button>Discover Now</button>
+
+      </div>
+
+    </section>
+    <section class="pc-4">
+     <div class="pc4-container">
+       <p class="sm-title">THE</p>
+          <h1 class="main-title">iX1</h1>
+          <p class="sub-title">LONG WHEELBASE.</p>
+          <p class="about">DOMINATE EVERYDAY. YOUR WAY.</p>
+          <button class="pc4-btn">Know More</button>
+
+     </div>
+
+    </section>
+    <section class="bmw-ser">
+      <div class="bmw-container">
+        <div class="bmw-img">
+          <img src="	https://bmw.scene7.com/is/image/BMW/DI23_000154732:3to2?fmt=webp&wid=600&hei=400" alt="bmw filacial serveices">
+
+        </div>
+        <div class="bmw-text">
+          <h2>BMW Financial Services.</h2>
+          <p> Explore incredible financing options, flexible lease deals,
+                comprehensive protection and insurance plans, and special offers
+                for special drivers. BMW Financial Services provide comfort,
+                confidence, and a stress-free route to your next Ultimate
+                Driving Machine.</p>
+                 <a href="#" class="learn-more">
+                Learn more →
+            </a>
+        </div>
+
+      </div>
+
+    </section>
+    <div class="select-ser-container">
+      <div class="ser-list d-none d-md-flex">
+        <span class="ser-title ms-5">Select a Series</span>
+          <span>X1</span>
+        <span>X2</span>
+        <span>X3</span>
+        <span>X4</span>
+        <span>X5</span>
+        <span>X6</span>
+        <span>X7</span>
+        <span>2</span>
+        <span>3</span>
+        <span>4</span>
+        <span>5</span>
+        <span>7</span>
+        <span>8</span>
+        <span>Z4</span>
+        <span>i4</span>
+        <span>i5</span>
+        <span>i7</span>
+        <span>iX</span>
+        <span>XM</span>
+        <span>BMW M</span>
+
+      </div>
+      <!-- mobile view -->
+       <div class="ser-mobile d-md-none">
+        <button class="btn w-100 ser-mobile-btn text-center" data-bs-toggle="offcanvas" data-bs-target="#bmwOffcanvas">
+          ALL BMW MODELS >
+        </button>
+
+       </div>
+       <!-- offcanvas -->
+        <div class="offcanvas offcanvas-bottom" tabindex="-1" id="bmwOffcanvas">
+          <div class="offcanva-header">
+            <h5 class="offcanva-title">All BMW Models</h5>
+    <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+          </div>
+           <div class="offcanva-body">
+    <div class="d-flex flex-wrap gap-3">
+        <span>X1</span><span>X2</span><span>X3</span><span>X4</span><span>X5</span>
+        <span>X6</span><span>X7</span><span>2</span><span>3</span><span>4</span>
+        <span>5</span><span>7</span><span>8</span><span>Z4</span><span>i4</span>
+        <span>i5</span><span>i7</span><span>iX</span><span>XM</span><span>BMW M</span>
+    </div>
+  </div>
+
+        </div>
+
+    </div>
+    <footer class="bmw-footer">
+      <div class="footer-desktop">
+        <div class="footer-column">
+          <h4>THE BMW DIFFERENCE</h4>
+           <a href="#">My BMW App</a>
+            <a href="#">BMW Individual</a>
+            <a href="#">BMW All-Electric</a>
+            <a href="#">Plug-in Hybrid Electric</a>
+            <a href="#">Concept Vehicles</a>
+            <a href="#">BMW ConnectedDrive</a>
+            <a href="#">Remote Software Upgrades</a>
+            <a href="#">BMW Driver Assistance</a>
+
+        </div>
+            <div class="footer-column">
+            <h4>Experience & Partnerships</h4>
+            <a href="#">Performance Driving School</a>
+            <a href="#">Ultimate Driving Experience</a>
+            <a href="#">Performance Center Delivery</a>
+            <a href="#">M Track Days</a>
+            <a href="#">BMW M Motorsport</a>
+            <a href="#">BMW Championship</a>
+            <a href="#">Monticello Motor Club</a>
+            <a href="#">BMW Motorcycles</a>
+        </div>
+          <div class="footer-column">
+            <h4>Online Shopping Tools</h4>
+            <a href="#">Shop BMW Parts & Accessories</a>
+            <a href="#">Shop New Inventory</a>
+            <a href="#">Shop Pre-Owned Inventory</a>
+            <a href="#">Build Your Own</a>
+            <a href="#">Shop Online</a>
+            <a href="#">Lease & Financing Offers</a>
+            <a href="#">Estimate Payment</a>
+            <a href="#">Request a Test Drive</a>
+        </div>
+          <div class="footer-column">
+            <h4>Finance & Incentives</h4>
+            <a href="#">Apply for Financing</a>
+            <a href="#">BMW Financial Services</a>
+            <a href="#">Get Auto Insurance Quotes</a>
+            <a href="#">Manage Your BMW Account</a>
+            <a href="#">BMW Military Program</a>
+            <a href="#">BMW Corporate Fleet Program</a>
+            <a href="#">BMW College Graduate Program</a>
+            <a href="#">BMW Mobility Program</a>
+        </div>
+
+      </div>
+      <!-- mobile version -->
+       <div class="footer-mobile">
+        <div class="mobile-section">
+             <button class="mobile-header">
+                The BMW Difference <span>⌄</span>
+            </button>
+             <div class="mobile-content">
+                <a href="#">My BMW App</a>
+                <a href="#">BMW Individual</a>
+                <a href="#">BMW All-Electric</a>
+                <a href="#">Plug-in Hybrid Electric</a>
+                <a href="#">Concept Vehicles</a>
+                <a href="#">BMW ConnectedDrive</a>
+                <a href="#">Remote Software Upgrades</a>
+                <a href="#">BMW Driver Assistance</a>
+            </div>
+
+        </div>
+          <div class="mobile-section">
+            <button class="mobile-header">
+                Experience & Partnerships <span>⌄</span>
+            </button>
+            <div class="mobile-content">
+                <a href="#">Performance Driving School</a>
+                <a href="#">Ultimate Driving Experience</a>
+                <a href="#">Performance Center Delivery</a>
+                <a href="#">M Track Days</a>
+                <a href="#">BMW M Motorsport</a>
+                <a href="#">BMW Championship</a>
+                <a href="#">Monticello Motor Club</a>
+                <a href="#">BMW Motorcycles</a>
+            </div>
+        </div>
+         <div class="mobile-section">
+            <button class="mobile-header">
+                Online Shopping Tools <span>⌄</span>
+            </button>
+            <div class="mobile-content">
+                <a href="#">Shop BMW Parts & Accessories</a>
+                <a href="#">Shop New Inventory</a>
+                <a href="#">Shop Pre-Owned Inventory</a>
+                <a href="#">Build Your Own</a>
+                <a href="#">Shop Online</a>
+                <a href="#">Lease & Financing Offers</a>
+                <a href="#">Estimate Payment</a>
+                <a href="#">Request a Test Drive</a>
+            </div>
+        </div>
+        <div class="mobile-section">
+            <button class="mobile-header">
+                Finance & Incentives <span>⌄</span>
+            </button>
+            <div class="mobile-content">
+                <a href="#">Apply for Financing</a>
+                <a href="#">BMW Financial Services</a>
+                <a href="#">Get Auto Insurance Quotes</a>
+                <a href="#">Manage Your BMW Account</a>
+                <a href="#">BMW Military Program</a>
+                <a href="#">BMW Corporate Fleet Program</a>
+            </div>
+        </div>
+
+
+
+       </div>
+       <div class="footer-social">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-instagram"></i>
+
+       </div>
+
+    </footer>
+   <footer class="bmw-legal shadow">
+    <div class="container">
+        <div class="legal-container">
+            <ul class="legal-row " id="fr">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Do Not Sell or Share My Personal Information <span><i class="bi bi-arrow-up-right"></i></span></a></li>
+                <li><a href="#">Manage Cookies <span><i class="bi bi-arrow-up-right"></i></span></a></li>
+                <li><a href="#">Safety and Emission Recalls</a></li>
+                <li><a href="#">Fraud Warning</a></li>
+            </ul>
+
+            <ul class="legal-row" id="sn">
+                <li><a href="#">BMW Accessibility </a></li>
+                <li><a href="#">BMW Press Room</a></li>
+                <li><a href="#">Site Map</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">BMW Bank</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Pricing Information</a></li>
+                <li><a href="#">DISCONNECT REMOTE VEHICLE ACCESS</a></li>
+            </ul>
+        </div>
+
+        <p class="copyright">
+            © 2025 BMW of North America, LLC. The BMW name, BMW logo, model names, 
+            and other trademarks are trademarks of BMW AG.
+        </p>
+
+    </div>
+</footer>
+
+
+    
+    
+
+
+
+
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+
+  </script>
+  <script>
+    const headers=document.querySelectorAll('.mobile-header')
+    headers.forEach((header)=>{
+      header.addEventListener('click',()=>
+    {
+      const content=header.nextElementSibling;
+      content.style.display=content.style.display==="block"?"none":"block"
+    })
+    })
+  </script>
+
+</body>
+
+</html>

@@ -49,7 +49,7 @@
     height: 30vh;
   }
     #st-1{
-    margin-top: 100px;
+    padding-top: 300px;
     
   }
 }
@@ -263,7 +263,7 @@ z-index: 4;
   .content {
     
     top: 60%;
-    margin-left: 20%;
+    margin-left: 10%;
     padding-left: 10%;
   }
   #video-background{
@@ -294,7 +294,7 @@ z-index: 4;
 @media(max-width: 480px) {
   .content {
     top: 60%;
-    padding-left: 20%;
+    padding-left: 10%;
   }
   .content h1{
     font-size: 2rem;
